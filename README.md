@@ -123,7 +123,7 @@ event_bookings.txt                        # Auto-generated: stores booking data
 
 **Nazmul Karim Abir**
 Student, Electrical and Computer Engineering (ECE), North South University
-📧 nazmulkarimabir2004@gmail.com
+📧 nazmulkarimabir0@gmail.com
 
 ---
 
